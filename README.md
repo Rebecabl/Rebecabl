@@ -46,6 +46,13 @@ Principais interesses técnicos e de pesquisa: Inteligência Artificial,  Engenh
 
 ---
 
+### Projetos Educacionais
+
+- **[Missão Português](https://rebecabl.github.io/missao-portugues/)** ([Repositório](https://github.com/Rebecabl/missao-portugues)) — Plataforma interativa de Língua Portuguesa (PWA) com 4 módulos (Numerais, Verbos, Interjeições e Sujeito e Predicado), 20 aulas e mais de 250 exercícios comentados, sistema de XP, estrelas, simulados e relatório em PDF.
+- **[Missão Matemática](https://rebecabl.github.io/missao-matematica/)** ([Repositório](https://github.com/Rebecabl/missao-matematica)) — Plataforma interativa de Matemática (PWA) com 4 módulos (Medidas de tempo, Temperatura, Geometria e figuras, e Probabilidade e estatística), 20 aulas e 240 exercícios comentados, sistema de XP, estrelas, simulados e relatório em PDF.
+
+---
+
 <div align="center">
 
 ### Contato
