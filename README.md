@@ -48,7 +48,7 @@ Principais interesses técnicos e de pesquisa: Inteligência Artificial,  Engenh
 
 ### Projetos Educacionais
 
-- **[Missão Ensino Fundamental](https://rebecabl.github.io/missao-ensino-fundamental/)** ([Repositório](https://github.com/Rebecabl/missao-ensino-fundamental)) — Portal educacional unificado (PWA offline-first) com **4 matérias** (Língua Portuguesa, Matemática, História e Geografia), **16 módulos**, **80 aulas** e **651 questões comentadas**, com XP consolidado, simulados e relatório em PDF.
+- **[Missão Ensino Fundamental](https://rebecabl.github.io/missao-ensino-fundamental/)** ([Repositório](https://github.com/Rebecabl/missao-ensino-fundamental)) — Portal educacional unificado (PWA offline-first) com **4 matérias** (Língua Portuguesa, Matemática, História e Geografia), **20 módulos**, **100 aulas** e **731 questões comentadas**, com XP consolidado, simulados e relatório em PDF.
 - **[Missão Português](https://rebecabl.github.io/missao-portugues/)** ([Repositório](https://github.com/Rebecabl/missao-portugues)) — Plataforma interativa de Língua Portuguesa (PWA) com 4 módulos (Numerais, Verbos, Interjeições e Sujeito e Predicado), 20 aulas e mais de 250 exercícios comentados, sistema de XP, estrelas, simulados e relatório em PDF.
 - **[Missão Matemática](https://rebecabl.github.io/missao-matematica/)** ([Repositório](https://github.com/Rebecabl/missao-matematica)) — Plataforma interativa de Matemática (PWA) com 4 módulos (Medidas de tempo, Temperatura, Geometria e figuras, e Probabilidade e estatística), 20 aulas e 240 exercícios comentados, sistema de XP, estrelas, simulados e relatório em PDF.
 
