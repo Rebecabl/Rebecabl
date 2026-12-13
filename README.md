@@ -46,7 +46,36 @@ Principais interesses técnicos e de pesquisa: Inteligência Artificial,  Engenh
 
 ---
 
-### Projetos Educacionais
+### Projetos — UEPB (Universidade Estadual da Paraíba)
+
+- **C4 Model Builder** — Plataforma interativa de modelagem arquitetural (C4 Model) aplicada às disciplinas de Engenharia de Software ([Apresentação](https://github.com/uepb-es-projetos/Apresentacao-C4Model)):
+  - *Lab. de Engenharia de Software I:* [Manhã](https://uepb-es-projetos.github.io/C4Model-LabES1-Manha/) ([Repo](https://github.com/uepb-es-projetos/C4Model-LabES1-Manha)) · [Noite](https://uepb-es-projetos.github.io/C4Model-LabES1-Noite/) ([Repo](https://github.com/uepb-es-projetos/C4Model-LabES1-Noite))
+  - *Engenharia de Software II:* [Manhã](https://uepb-es-projetos.github.io/C4Model-ES2-Manha/) ([Repo](https://github.com/uepb-es-projetos/C4Model-ES2-Manha)) · [Noite](https://uepb-es-projetos.github.io/C4Model-ES2-Noite/) ([Repo](https://github.com/uepb-es-projetos/C4Model-ES2-Noite))
+  - *Tópicos Especiais em ES I:* [Manhã](https://uepb-es-projetos.github.io/C4Model-TopicosEspeciais-Manha/) ([Repo](https://github.com/uepb-es-projetos/C4Model-TopicosEspeciais-Manha)) · [Noite](https://uepb-es-projetos.github.io/C4Model-TopicosEspeciais-Noite/) ([Repo](https://github.com/uepb-es-projetos/C4Model-TopicosEspeciais-Noite))
+- **UML Lab** — Laboratório interativo de modelagem UML para Laboratório de Engenharia de Software I ([Repositório Base](https://github.com/uepb-es-projetos/UML-Lab)):
+  - [Turma da Manhã](https://uepb-es-projetos.github.io/UMLLab-LabES1-Manha/) ([Repo](https://github.com/uepb-es-projetos/UMLLab-LabES1-Manha)) · [Turma da Noite](https://uepb-es-projetos.github.io/UMLLab-LabES1-Noite/) ([Repo](https://github.com/uepb-es-projetos/UMLLab-LabES1-Noite))
+- **TaskManager (Matriz de Riscos e Acompanhamento)** — Painel de acompanhamento de equipes e matriz de riscos dos projetos das turmas:
+  - *Lab. de Engenharia de Software I:* [Manhã](https://uepb-es-projetos.github.io/TaskManager-Manha/) ([Repo](https://github.com/uepb-es-projetos/TaskManager-Manha)) · [Noite](https://uepb-es-projetos.github.io/TaskManager/) ([Repo](https://github.com/uepb-es-projetos/TaskManager))
+  - *Engenharia de Software II:* [Manhã](https://github.com/uepb-es-projetos/TaskManager-ES2-Manha) · [Noite](https://github.com/uepb-es-projetos/TaskManager-ES2-Noite)
+  - *Tópicos Especiais em ES I:* [Manhã](https://github.com/uepb-es-projetos/TaskManager-TEES-Manha) · [Noite](https://github.com/uepb-es-projetos/TaskManager-TEES-Noite)
+- **[FrontLab](https://uepb-es-projetos.github.io/FrontLab/)** ([Repositório](https://github.com/uepb-es-projetos/FrontLab)) — Laboratório prático de Front-end para as turmas de Laboratório de Engenharia de Software.
+- **[TaskLab — Git & GitHub](https://github.com/Rebecabl/tasklab-git-github)** — Laboratório de colaboração em software (GitHub Flow, Conventional Commits, Pull Requests, Code Review e resolução de conflitos) para Tópicos Especiais em ES I.
+- **[Hackathon ES II](https://github.com/uepb-es-projetos/hackathon-es2-uepb)** — Repositório dos hackathons da disciplina de Engenharia de Software II.
+- **[MFP – UEPB](https://github.com/uepb-es-projetos/mfp-uepb)** — Materiais e ações da Maratona Feminina de Programação (SBC) na UEPB.
+
+---
+
+### Projetos — Capacita IREDE (Trilha Java)
+
+- **[Capacita IREDE — Trilha de Formação Java](https://github.com/Rebecabl/Capacita-IREDE)** — Repositório central dos projetos práticos da trilha Java, organizados em evolução progressiva nos módulos **Básico** (Console e POO), **Intermediário** (JavaFX, SQLite/JDBC, Generics e JUnit) e **Avançado** (Arquitetura e APIs):
+  - **TaskManager** — Gerenciador de tarefas (Console → JavaFX + SQLite + JUnit).
+  - **FinTracker** — Sistema de controle financeiro (Console → JavaFX + SQLite).
+  - **MyContacts** — Agenda de contatos (Console → JavaFX + SQLite).
+- **[Java Hands-On](https://github.com/Rebecabl/Java-Hands-On)** — Coletânea de mini-projetos práticos desenvolvidos para estudo e ensino da linguagem Java.
+
+---
+
+### Projetos Educacionais (PWAs)
 
 - **[Missão Ensino Fundamental](https://rebecabl.github.io/missao-ensino-fundamental/)** ([Repositório](https://github.com/Rebecabl/missao-ensino-fundamental)) — Portal educacional unificado (PWA offline-first) com **9 matérias** (Português, Matemática, História, Geografia, Ciências, Inglês, Artes, Educação Financeira e Ética), **42 módulos**, **210 aulas** e **1.071 questões comentadas**, com XP consolidado, simulados e relatório em PDF.
 - **[Missão Português](https://rebecabl.github.io/missao-portugues/)** ([Repositório](https://github.com/Rebecabl/missao-portugues)) — Plataforma interativa de Língua Portuguesa (PWA) com 4 módulos (Numerais, Verbos, Interjeições e Sujeito e Predicado), 20 aulas e mais de 250 exercícios comentados, sistema de XP, estrelas, simulados e relatório em PDF.
