@@ -8,7 +8,7 @@
 
 ### Sobre Mim
 
-Sou Desenvolvedora de Software e Bacharela em Ciência da Computação pela Universidade Estadual da Paraíba (UEPB). Trabalho como Instrutora de Java, enquanto realizo MBA em Gestão de Projetos e Metodologias Ágeis. Possuo também pós-graduação em Engenharia de Software.
+Sou Desenvolvedora de Software e Bacharela em Ciência da Computação pela Universidade Estadual da Paraíba (UEPB). Atuo como **Professora na UEPB** e **Instrutora de Java**, enquanto curso **Matemática** e realizo MBA em Gestão de Projetos e Metodologias Ágeis. Possuo também pós-graduação em Engenharia de Software.
 
 Fundadora e coordenadora do **Mulheres da Ciência (MDC UEPB)** e **Embaixadora da Maratona Feminina de Programação (MFP – SBC)**.
 
@@ -53,12 +53,15 @@ Espaços no GitHub onde centralizo meus estudos, disciplinas universitárias e f
 | Organização | Foco & Atuação | Acesso |
 | :--- | :--- | :--- |
 | **Estudos & Pesquisa** | Organização pessoal dedicada a estudos contínuos, experimentos técnicos e aprofundamento em Engenharia de Software, Java, Python e Inteligência Artificial. | [![rebecabl-study](https://img.shields.io/badge/rebecabl--study-E61C9B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rebecabl-study) |
-| **UEPB — Engenharia de Software** | Ecossistema acadêmico com plataformas interativas e laboratórios práticos para as turmas da UEPB (C4 Model Builder, UML Lab, TaskManager e FrontLab), além de hackathons e ações da MFP – UEPB. | [![uepb-es-projetos](https://img.shields.io/badge/uepb--es--projetos-E61C9B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/uepb-es-projetos) |
+| **UEPB — Engenharia de Software** | Organização onde atuo como **Professora na UEPB**, reunindo plataformas interativas e laboratórios práticos para as disciplinas de Engenharia de Software (C4 Model Builder, UML Lab, TaskManager e FrontLab), além de hackathons e ações da MFP – UEPB. | [![uepb-es-projetos](https://img.shields.io/badge/uepb--es--projetos-E61C9B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/uepb-es-projetos) |
 | **Capacita IREDE** | Organização do programa Capacita IREDE onde atuo como **Instrutora de Java**, conduzindo turmas em projetos práticos de POO, JavaFX, bancos de dados e testes automatizados. | [![Capacita-Irede-C1](https://img.shields.io/badge/Capacita--Irede--C1-E61C9B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Capacita-Irede-C1) |
+| **Matemática** | Organização dedicada à minha graduação em **Matemática**, reunindo estudos, resoluções, materiais didáticos e aplicações computacionais voltadas ao curso. | ![Em breve](https://img.shields.io/badge/Em_breve-E61C9B?style=for-the-badge&logo=github&logoColor=white) |
 
 ---
 
 ### Projetos Educacionais (PWAs)
+
+Plataformas educacionais desenvolvidas para os estudantes do **Instituto Educacional Dentinho de Leite** (Escola Dente de Leite):
 
 - **[Missão Ensino Fundamental](https://rebecabl.github.io/missao-ensino-fundamental/)** — Portal educacional unificado (PWA offline-first) com **9 matérias** (Português, Matemática, História, Geografia, Ciências, Inglês, Artes, Educação Financeira e Ética), **42 módulos**, **210 aulas** e **1.071 questões comentadas**, com XP consolidado, simulados e relatório em PDF.
 - **[Missão Português](https://rebecabl.github.io/missao-portugues/)** — Plataforma interativa de Língua Portuguesa (PWA) com 4 módulos (Numerais, Verbos, Interjeições e Sujeito e Predicado), 20 aulas e mais de 250 exercícios comentados, sistema de XP, estrelas, simulados e relatório em PDF.
