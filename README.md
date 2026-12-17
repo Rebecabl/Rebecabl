@@ -46,32 +46,15 @@ Principais interesses técnicos e de pesquisa: Inteligência Artificial,  Engenh
 
 ---
 
-### Projetos — UEPB (Universidade Estadual da Paraíba)
+### Organizações
 
-- **C4 Model Builder** — Plataforma interativa de modelagem arquitetural (C4 Model) aplicada às disciplinas de Engenharia de Software:
-  - *Lab. de Engenharia de Software I:* [Demo Manhã](https://uepb-es-projetos.github.io/C4Model-LabES1-Manha/) · [Demo Noite](https://uepb-es-projetos.github.io/C4Model-LabES1-Noite/)
-  - *Engenharia de Software II:* [Demo Manhã](https://uepb-es-projetos.github.io/C4Model-ES2-Manha/) · [Demo Noite](https://uepb-es-projetos.github.io/C4Model-ES2-Noite/)
-  - *Tópicos Especiais em ES I:* [Demo Manhã](https://uepb-es-projetos.github.io/C4Model-TopicosEspeciais-Manha/) · [Demo Noite](https://uepb-es-projetos.github.io/C4Model-TopicosEspeciais-Noite/)
-- **UML Lab** — Laboratório interativo de modelagem UML para Laboratório de Engenharia de Software I:
-  - [Demo Manhã](https://uepb-es-projetos.github.io/UMLLab-LabES1-Manha/) · [Demo Noite](https://uepb-es-projetos.github.io/UMLLab-LabES1-Noite/)
-- **TaskManager (Matriz de Riscos e Acompanhamento)** — Painel de acompanhamento de equipes e matriz de riscos dos projetos das turmas:
-  - *Lab. de Engenharia de Software I:* [Demo Manhã](https://uepb-es-projetos.github.io/TaskManager-Manha/) · [Demo Noite](https://uepb-es-projetos.github.io/TaskManager/)
-  - *Engenharia de Software II:* [Demo Manhã](https://uepb-es-projetos.github.io/TaskManager-ES2-Manha/) · [Demo Noite](https://uepb-es-projetos.github.io/TaskManager-ES2-Noite/)
-  - *Tópicos Especiais em ES I:* [Demo Manhã](https://uepb-es-projetos.github.io/TaskManager-TEES-Manha/) · [Demo Noite](https://uepb-es-projetos.github.io/TaskManager-TEES-Noite/)
-- **[FrontLab](https://uepb-es-projetos.github.io/FrontLab/)** — Laboratório prático de Front-end para as turmas de Laboratório de Engenharia de Software.
-- **TaskLab — Git & GitHub** — Laboratório de colaboração em software (GitHub Flow, Conventional Commits, Pull Requests, Code Review e resolução de conflitos) para Tópicos Especiais em ES I.
-- **Hackathon ES II** — Hackathons da disciplina de Engenharia de Software II.
-- **MFP – UEPB** — Ações e materiais da Maratona Feminina de Programação (SBC) na UEPB.
+Espaços no GitHub onde centralizo meus estudos, disciplinas universitárias e formações técnicas:
 
----
-
-### Projetos — Capacita IREDE (Trilha Java)
-
-- **Capacita IREDE — Trilha de Formação Java** — Projetos práticos da trilha Java, organizados em evolução progressiva nos módulos **Básico** (Console e POO), **Intermediário** (JavaFX, SQLite/JDBC, Generics e JUnit) e **Avançado** (Arquitetura e APIs):
-  - **TaskManager** — Gerenciador de tarefas (Console → JavaFX + SQLite + JUnit).
-  - **FinTracker** — Sistema de controle financeiro (Console → JavaFX + SQLite).
-  - **MyContacts** — Agenda de contatos (Console → JavaFX + SQLite).
-- **Java Hands-On** — Coletânea de mini-projetos práticos desenvolvidos para estudo e ensino da linguagem Java.
+| Organização | Foco & Atuação | Acesso |
+| :--- | :--- | :--- |
+| **Estudos & Pesquisa** | Organização pessoal dedicada a estudos contínuos, experimentos técnicos e aprofundamento em Engenharia de Software, Java, Python e Inteligência Artificial. | [![rebecabl-study](https://img.shields.io/badge/rebecabl--study-E61C9B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rebecabl-study) |
+| **UEPB — Engenharia de Software** | Ecossistema acadêmico com plataformas interativas e laboratórios práticos para as turmas da UEPB (C4 Model Builder, UML Lab, TaskManager e FrontLab), além de hackathons e ações da MFP – UEPB. | [![uepb-es-projetos](https://img.shields.io/badge/uepb--es--projetos-E61C9B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/uepb-es-projetos) |
+| **Capacita IREDE** | Organização do programa Capacita IREDE onde atuo como **Instrutora de Java**, conduzindo turmas em projetos práticos de POO, JavaFX, bancos de dados e testes automatizados. | [![Capacita-Irede-C1](https://img.shields.io/badge/Capacita--Irede--C1-E61C9B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Capacita-Irede-C1) |
 
 ---
 
